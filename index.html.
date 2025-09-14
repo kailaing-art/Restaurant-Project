@@ -1,10 +1,219 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Welcome To Kai's Bistro</title>
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1366">
+  <meta name="description" content="Welcome to Kai’s Bistro – A modern dining experience.">
+  <title>Welcome to Kai’s Bistro | Kai Laing, 2025</title>
 
+  <style>
+    /* ===== Reset ===== */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    #wrapper {
+      width: 1366px;
+      margin: 0 auto;
+      background-color: #fff;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 4px solid #d4af37;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-style: italic;
+      color: #ccc;
+    }
+
+    /* ===== Hero Banner ===== */
+    .banner {
+      background: url('https://images.unsplash.com/photo-1600891964095-5fd3f3c7e9ad?auto=format&fit=crop&w=1366&q=80') no-repeat center center;
+      background-size: cover;
+      height: 450px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: #fff;
+      text-align: center;
+    }
+    .banner::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+    .banner-text {
+      position: relative;
+      z-index: 1;
+    }
+    .banner-text h2 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    .banner-text p {
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    /* ===== Main ===== */
+    main {
+      padding: 40px;
+    }
+    main h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #222;
+      border-bottom: 2px solid #d4af37;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* ===== Menu Preview ===== */
+    .menu-preview {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .menu-item {
+      flex: 1 1 calc(33% - 20px);
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .menu-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+    .menu-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .menu-item h3 {
+      margin: 15px;
+      font-size: 1.5rem;
+      color: #111;
+    }
+    .menu-item p {
+      margin: 0 15px 20px;
+      color: #555;
+    }
+
+    /* ===== Visit Us Section ===== */
+    .visit {
+      margin-top: 50px;
+    }
+    .visit iframe {
+      width: 100%;
+      height: 350px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 30px;
+      font-size: 0.85rem;
+      text-align: center;
+      position: relative;
+    }
+    .socials {
+      margin-bottom: 15px;
+    }
+    .socials a {
+      display: inline-block;
+      margin: 0 10px;
+      color: #d4af37;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+    .socials a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
 <body>
+  <div id="wrapper">
+    <!-- ===== Header ===== -->
+    <header>
+      <h1>Kai’s Bistro</h1>
+      <p>Fine Dining · Local Flavors · Crafted with Care</p>
+    </header>
+
+    <!-- ===== Banner ===== -->
+    <section class="banner">
+      <div class="banner-text">
+        <h2>Experience Flavor Like Never Before</h2>
+        <p>Where every dish tells a story</p>
+      </div>
+    </section>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+      <h2>About Us</h2>
+      <p>At Kai’s Bistro, we believe in fresh ingredients, bold flavors, and unforgettable dining. Our chefs craft each dish with passion and creativity to bring you the best of international cuisine.</p>
+
+      <h2>Menu Highlights</h2>
+      <div class="menu-preview">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1601924928368-6e0e3bfb3c9a?auto=format&fit=crop&w=600&q=80" alt="Signature Pasta">
+          <h3>Signature Pasta</h3>
+          <p>Handmade pasta with seasonal ingredients.</p>
+        </div>
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80" alt="Seared Salmon">
+          <h3>Seared Salmon</h3>
+          <p>Fresh Atlantic salmon with a citrus glaze.</p>
+        </div>
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1529692236671-f1dc28e66c3f?auto=format&fit=crop&w=600&q=80" alt="Vegan Delight">
+          <h3>Vegan Delight</h3>
+          <p>Colorful plant-based bowl packed with nutrients.</p>
+        </div>
+      </div>
+
+      <div class="visit">
+        <h2>Visit Us</h2>
+        <p>123 Bistro Lane, Atlanta, GA</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3303.6393300952945!2d-84.39026448478365!3d33.74909838068862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f50390dfaf0b3f%3A0xf1d39a8f7a56a7dd!2sAtlanta%2C%20GA!5e0!3m2!1sen!2sus!4v1695486212345"></iframe>
+      </div>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="socials">
+        <a href="#">Facebook</a> |
+        <a href="#">Instagram</a> |
+        <a href="#">Twitter</a>
+      </div>
+      <p>© 2025, Kai Laing. This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p>
+    </footer>
+  </div>
 </body>
 </html>
